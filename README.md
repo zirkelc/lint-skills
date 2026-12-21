@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>lint-skills</h1>
+  <h1>/lint-skills</h1>
   <p>An Agent Skill that checks Agent Skills against the official authoring rules and the rules of your project, and proposes a fix for each finding.</p>
 </div>
 
