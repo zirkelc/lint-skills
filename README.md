@@ -45,12 +45,6 @@ Or copy `skills/lint-skills` into `.claude/skills` or `.agents/skills` of your r
 Add this line to your instructions file, so that the agent runs the check after each change to a skill:
 
 ```markdown
-**After you create or change a skill, call /lint-skills.**
-```
-
-In Claude Code, the agent calls a skill with the Skill tool. Name the tool in the line:
-
-```markdown
 **After you create or change a skill, call /lint-skills with the Skill tool.**
 ```
 
